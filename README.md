@@ -10,4 +10,4 @@ I work with public filings and economic data in Geneva, Switzerland. I use Pytho
 - **[Bond portfolios](https://lab.aabdurashidov.ch/bonds.html)** — How does a limit on each fund change portfolio risk?
 - **[Deal financing](https://lab.aabdurashidov.ch/financing.html)** — How much does a change in borrowing costs affect a deal?
 
-[Project repository](https://github.com/asadik4444-bot/lab) · [Data and methods](https://lab.aabdurashidov.ch/method.html) · [Personal website](https://aabdurashidov.ch/)
+[Open Finance Lab](https://lab.aabdurashidov.ch/) · [Data and methods](https://lab.aabdurashidov.ch/method.html) · [Personal website](https://aabdurashidov.ch/)
